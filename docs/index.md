@@ -1,5 +1,7 @@
 # mojo-bson
 
+>[Serialization](https://leo-gan.github.io/serialization/) is the hub for the theory, the history, and the benchmarks.
+
 mojo-bson is a [BSON](https://bsonspec.org/spec.html) serializer written in
 [Mojo](https://www.modular.com/mojo). The runtime and the code generator are
 Mojo. They do not wrap libbson or any other C, C++, or Rust BSON library.
